@@ -1,0 +1,1 @@
+# Small enterprise Power BI environment (Sales & Finance)
